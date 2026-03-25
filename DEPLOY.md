@@ -149,7 +149,7 @@ nohup java -jar cet4-backend-1.0.0.jar > app.log 2>&1 &
 
 如有问题，请查看项目文档或联系开发者。
 创作不易，多多支持！
-更多毕设、答辩项目请call
+更多毕设、答辩项目等等 ~ 请call
 wx~T15790550823
 
 ![输入图片说明](database/336.jpg)
