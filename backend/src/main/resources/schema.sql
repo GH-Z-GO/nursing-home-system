@@ -1,0 +1,20 @@
+-- -- CET-4 单词表初始化
+-- CREATE TABLE IF NOT EXISTS word (
+--     id INTEGER PRIMARY KEY AUTOINCREMENT,
+--     word VARCHAR(100) NOT NULL,
+--     phonetic_uk VARCHAR(100),
+--     phonetic_us VARCHAR(100),
+--     definition VARCHAR(500),
+--     translation TEXT,
+--     example TEXT,
+--     example_translation TEXT,
+--     difficulty INTEGER DEFAULT 1,
+--     review_count INTEGER DEFAULT 0,
+--     correct_count INTEGER DEFAULT 0,
+--     last_review_time BIGINT,
+--     category VARCHAR(50)
+-- );
+--
+-- -- 创建索引
+-- CREATE INDEX IF NOT EXISTS idx_word ON word(word);
+-- CREATE INDEX IF NOT EXISTS idx_category ON word(category);
