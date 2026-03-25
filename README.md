@@ -95,12 +95,12 @@ npm run dev
 ## 🔊 发音说明
 
 使用有道词典免费API，无需申请密钥：
-- 英式发音：`https://dict.youdao.com/dictvoice?type=1&audio=单词`
-- 美式发音：`https://dict.youdao.com/dictvoice?type=2&audio=单词`
+- 英式发音：`https://dict.youdao.com/dictvoice?type=1&audio=`
+- 美式发音：`https://dict.youdao.com/dictvoice?type=2&audio=`
 
 ## 📖 API文档
 
-启动后端后访问：http://localhost:8080/api/system/health
+启动后端后访问：http://localhost:8080
 
 主要接口：
 - GET /api/word/list - 获取单词列表
@@ -122,3 +122,13 @@ npm run dev
 ## 📄 许可证
 
 MIT License
+
+
+
+如有问题，请查看项目文档或联系开发者。
+（想要完整项目私信开发者）
+创作不易，多多支持！
+更多毕设、答辩项目等等 ~ 请call
+wx~T15790550823
+
+![输入图片说明](database/336.jpg)
