@@ -1,0 +1,29 @@
+# ---- Java / Maven ----
+target/
+*.class
+*.jar
+*.war
+*.iml
+.idea/
+.mvn/
+mvnw
+mvnw.cmd
+
+# ---- Node / Vue ----
+node_modules/
+dist/
+.npm-cache/
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ---- IDE ----
+.vscode/
+*.swp
+
+# ---- OS ----
+Thumbs.db
+.DS_Store
+
+# ---- 运行时上传的图片（保留示例图，忽略后续新增） ----
+# Back-end/yanglaoyuanguanli/upload/
