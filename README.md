@@ -145,3 +145,4 @@ Windows 下也可以直接双击 `1-install.bat` → `2-run.bat`。前端跑在 
 - 该项目为教学 / 毕业设计用途，账号密码为**明文存储**、无密码加密与细粒度权限控制，不建议直接用于生产环境。
 - 上传的图片保存在 `Back-end/yanglaoyuanguanli/src/main/resources/static/upload/`，随项目一起提交，仅作演示。
 - 前端基于通用后台模板二次开发，页面按「列表 + 新增/编辑」成对组织，样式统一在 `src/assets/css/` 中调整。
+- 本项目为个人所有，禁止商用，仅供参考学习。
